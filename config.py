@@ -1,2 +1,7 @@
-TOKEN = "8988672380:AAEQPVivgE9zUAd5mfcuySrI-3LQo-ArQZM"
-ADMIN_ID = 599738652
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
+TOKEN = os.getenv("TOKEN")
+ADMIN_ID = int(os.getenv("ADMIN_ID"))
